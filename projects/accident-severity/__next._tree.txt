@@ -1,0 +1,9 @@
+:HL["/portfolio-review/_next/static/chunks/0ukk-doym9gf3.css","style"]
+:HL["/portfolio-review/_next/static/media/2580f6fa35283579-s.p.2sx7w1i-oeczu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/_next/static/media/4d759cc6bdbb85a5-s.p.3vazg7altfw31.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/projects/accident-prediction/app.webp","image",{"fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"accident-severity","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":262208,"c":"$Q2"}]]
+0:{"b":"m2-nnJvfBvxErF3gQ3uae","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

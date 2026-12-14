@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:"/portfolio-review/_next/static/chunks/1phaehub-_fa6.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+13:I[27201,["$3"],"IconMark"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"container-x flex min-h-[70dvh] flex-col items-start justify-center pt-24","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"mt-4 text-5xl font-light","children":"This page doesn't exist."}],["$","p",null,{"className":"mt-4 text-ink-2","children":"The link may be old, or the project may have moved."}],["$","div",null,{"className":"mt-8 flex gap-3","children":[["$","$La",null,{"href":"/","className":"rounded-full bg-ink px-5 py-3 text-sm text-paper","children":"Home"}],["$","$La",null,{"href":"/projects/","className":"rounded-full border border-ink/25 px-5 py-3 text-sm","children":"All projects"}]]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f8f6f2"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Rawan Alsubaie · Data Science, AI & Data Engineering"}],["$","meta","1",{"name":"description","content":"Rawan Alsubaie: Data Science, AI and Data Engineering. Case studies in AI product development, machine learning, computer vision, NLP and analytics, with my individual contributions stated on each."}],["$","meta","2",{"name":"application-name","content":"Rawan Alsubaie"}],["$","link","3",{"rel":"author","href":"https://www.linkedin.com/in/rawan-alsubaie-ds/"}],["$","meta","4",{"name":"author","content":"Rawan Alsubaie"}],["$","meta","5",{"name":"keywords","content":"Rawan Alsubaie,Data Scientist,AI Engineer,Machine Learning,Data Engineering,Riyadh,Saudi Arabia,Portfolio"}],["$","meta","6",{"name":"creator","content":"Rawan Alsubaie"}],["$","meta","7",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","8",{"name":"googlebot","content":"noindex, nofollow"}],["$","link","9",{"rel":"canonical","href":"https://rawan-alsubaie.github.io/portfolio-review/"}],["$","meta","10",{"property":"og:title","content":"Rawan Alsubaie · Data Science, AI & Data Engineering"}],["$","meta","11",{"property":"og:description","content":"Rawan Alsubaie: Data Science, AI and Data Engineering. Case studies in AI product development, machine learning, computer vision, NLP and analytics, with my individual contributions stated on each."}],["$","meta","12",{"property":"og:url","content":"https://rawan-alsubaie.github.io/portfolio-review/"}],["$","meta","13",{"property":"og:site_name","content":"Rawan Alsubaie"}],["$","meta","14",{"property":"og:locale","content":"en_US"}],["$","meta","15",{"property":"og:image","content":"https://rawan-alsubaie.github.io/portfolio-review/og.png"}],["$","meta","16",{"property":"og:image:width","content":"1200"}],["$","meta","17",{"property":"og:image:height","content":"630"}],["$","meta","18",{"property":"og:image:alt","content":"Rawan Alsubaie, Turning data into intelligent solutions."}],["$","meta","19",{"property":"og:type","content":"website"}],["$","meta","20",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","21",{"name":"twitter:title","content":"Rawan Alsubaie · Data Science, AI & Data Engineering"}],["$","meta","22",{"name":"twitter:description","content":"Rawan Alsubaie: Data Science, AI and Data Engineering. Case studies in AI product development, machine learning, computer vision, NLP and analytics, with my individual contributions stated on each."}],["$","meta","23",{"name":"twitter:image","content":"https://rawan-alsubaie.github.io/portfolio-review/og.png"}],["$","link","24",{"rel":"icon","href":"/portfolio-review/icon.svg?icon.07n3v4md14ru1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","25",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$8"}},"u":"$@15","b":"m2-nnJvfBvxErF3gQ3uae"}
+d:null
+15:true
+8:300
+8:C
+6:"$undefined"
+14:"$undefined"
+e:"$undefined"
