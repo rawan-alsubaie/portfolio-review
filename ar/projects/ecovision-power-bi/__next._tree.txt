@@ -1,0 +1,10 @@
+:HL["/portfolio-review/_next/static/chunks/0kg_i5xbr-cxk.css","style"]
+:HL["/portfolio-review/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/_next/static/media/75cb990346c55dc4-s.p.40bho2kviej2o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfolio-review/projects/powerbi/star-schema.webp","image",{"imageSizes":"(min-width: 1280px) 1180px, 100vw","fetchPriority":"high"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"ecovision-power-bi","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"projects","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"ar","h":262208,"c":"$Q2"}]]
+0:{"b":"qHynnPfncJG4JWCsLznmz","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
